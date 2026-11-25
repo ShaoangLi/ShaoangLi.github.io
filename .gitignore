@@ -5,3 +5,14 @@ my papers/
 fonts/
 unnamed.jpg
 *.tex
+
+# Private working files, not part of the site
+interview-prep/
+meeting_html/
+recording/
+research/
+idea-stage/
+refine-logs/
+tools/
+.aris/
+MANIFEST.md
