@@ -12,6 +12,7 @@ Disambiguation: this Shaoang Li works on machine learning theory and LLM systems
 - [Publications](https://shaoangli.github.io/publications.html): full publication list with links to every paper
 - [Experience](https://shaoangli.github.io/experience.html): employment, education, awards
 - [Service](https://shaoangli.github.io/service.html): area chair and reviewing, talks, teaching
+- [CV (PDF)](https://shaoangli.github.io/Shaoang_Li_CV.pdf): full curriculum vitae
 
 ## First-author papers
 
