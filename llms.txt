@@ -34,3 +34,4 @@ Disambiguation: this Shaoang Li works on machine learning theory and LLM systems
 - [ORCID](https://orcid.org/0000-0002-4025-5580)
 - [Semantic Scholar](https://www.semanticscholar.org/author/1423476812)
 - [GitHub](https://github.com/ShaoangLi)
+- [LinkedIn](https://www.linkedin.com/in/shaoangli/)
