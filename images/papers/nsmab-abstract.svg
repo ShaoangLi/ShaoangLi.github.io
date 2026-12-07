@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>Non-stationary bandits with constrained feedback: rewards drift, only B of T rounds reveal a reward; HYQUE paces its queries and attains near-optimal dynamic regret without knowing the drift</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#2f45c5"/></marker>
+<marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#1f309c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#6b707a"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#8a5a00"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#b9483a"/></marker>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#e6e3dd" stroke-width="3"/></pattern>
+</defs>
+<rect x="18.0" y="16.0" width="318.0" height="368.0" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<text x="34.0" y="40.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="119.9">REWARDS DRIFT</text>
+<text x="232.0" y="40.0" font-size="13" font-weight="600" fill="#6b707a" textLength="70.0">total drift ≤</text>
+<text x="306.0" y="40.0" font-size="13" font-weight="600" fill="#6b707a" font-style="italic" textLength="9.0">V</text>
+<text x="315.0" y="42.9" font-size="8.58" font-weight="600" fill="#6b707a" font-style="italic" textLength="5.0">T</text>
+<path d="M52 196 H280" fill="none" stroke="#d9d6cf" stroke-width="1.2"/>
+<path d="M52 196 V52" fill="none" stroke="#d9d6cf" stroke-width="1.2"/>
+<text x="42" y="127" font-size="12.5" font-style="italic" fill="#6b707a" text-anchor="middle" transform="rotate(-90 42 127)">mean reward</text>
+<path d="M52.0 83.0 L55.8 83.1 L59.6 83.2 L63.4 83.3 L67.2 83.4 L71.0 83.6 L74.8 83.9 L78.6 84.3 L82.4 84.8 L86.2 85.4 L90.0 86.3 L93.8 87.4 L97.6 88.9 L101.4 90.8 L105.2 93.1 L109.0 96.1 L112.8 99.6 L116.6 103.6 L120.4 108.2 L124.2 113.2 L128.0 118.4 L131.8 123.5 L135.6 128.3 L139.4 132.7 L143.2 136.6 L147.0 139.9 L150.8 142.5 L154.6 144.7 L158.4 146.4 L162.2 147.7 L166.0 148.7 L169.8 149.5 L173.6 150.1 L177.4 150.5 L181.2 150.9 L185.0 151.1 L188.8 151.3 L192.6 151.4 L196.4 151.5 L200.2 151.6 L204.0 151.7 L207.8 151.7 L211.6 151.8 L215.4 151.8 L219.2 151.8 L223.0 151.8 L226.8 151.8 L230.6 151.8 L234.4 151.8 L238.2 151.8 L242.0 151.8 L245.8 151.8 L249.6 151.8 L253.4 151.8 L257.2 151.8 L261.0 151.8 L264.8 151.8 L268.6 151.8 L272.4 151.8 L276.2 151.8 L280.0 151.8" fill="none" stroke="#2f45c5" stroke-width="2.6" stroke-linecap="round"/>
+<text x="286.0" y="156.3" font-size="12.5" font-weight="700" fill="#2f45c5" textLength="35.0">arm 1</text>
+<path d="M52.0 143.3 L55.8 143.2 L59.6 143.0 L63.4 142.8 L67.2 142.6 L71.0 142.2 L74.8 141.8 L78.6 141.2 L82.4 140.4 L86.2 139.4 L90.0 138.1 L93.8 136.3 L97.6 134.2 L101.4 131.5 L105.2 128.2 L109.0 124.4 L112.8 120.1 L116.6 115.4 L120.4 110.5 L124.2 105.5 L128.0 100.8 L131.8 96.5 L135.6 92.7 L139.4 89.5 L143.2 86.8 L147.0 84.7 L150.8 83.1 L154.6 81.8 L158.4 80.9 L162.2 80.2 L166.0 79.8 L169.8 79.7 L173.6 79.7 L177.4 79.9 L181.2 80.3 L185.0 81.0 L188.8 81.9 L192.6 83.2 L196.4 84.9 L200.2 87.0 L204.0 89.6 L207.8 92.7 L211.6 96.3 L215.4 100.3 L219.2 104.6 L223.0 108.9 L226.8 113.1 L230.6 117.1 L234.4 120.6 L238.2 123.6 L242.0 126.2 L245.8 128.3 L249.6 129.9 L253.4 131.2 L257.2 132.2 L261.0 133.0 L264.8 133.5 L268.6 134.0 L272.4 134.3 L276.2 134.6 L280.0 134.7" fill="none" stroke="#8a5a00" stroke-width="2.6" stroke-linecap="round"/>
+<text x="286.0" y="139.2" font-size="12.5" font-weight="700" fill="#8a5a00" textLength="35.0">arm 2</text>
+<path d="M52.0 165.6 L55.8 165.6 L59.6 165.6 L63.4 165.6 L67.2 165.6 L71.0 165.6 L74.8 165.6 L78.6 165.6 L82.4 165.6 L86.2 165.6 L90.0 165.6 L93.8 165.6 L97.6 165.6 L101.4 165.6 L105.2 165.6 L109.0 165.6 L112.8 165.6 L116.6 165.6 L120.4 165.6 L124.2 165.6 L128.0 165.5 L131.8 165.5 L135.6 165.4 L139.4 165.4 L143.2 165.3 L147.0 165.1 L150.8 165.0 L154.6 164.7 L158.4 164.4 L162.2 164.0 L166.0 163.4 L169.8 162.7 L173.6 161.7 L177.4 160.4 L181.2 158.8 L185.0 156.6 L188.8 153.9 L192.6 150.5 L196.4 146.5 L200.2 141.7 L204.0 136.3 L207.8 130.4 L211.6 124.2 L215.4 118.1 L219.2 112.2 L223.0 106.8 L226.8 102.0 L230.6 97.9 L234.4 94.6 L238.2 91.9 L242.0 89.7 L245.8 88.1 L249.6 86.8 L253.4 85.8 L257.2 85.0 L261.0 84.5 L264.8 84.1 L268.6 83.7 L272.4 83.5 L276.2 83.3 L280.0 83.2" fill="none" stroke="#9a978f" stroke-width="2.6" stroke-linecap="round"/>
+<text x="286.0" y="87.7" font-size="12.5" font-weight="700" fill="#9a978f" textLength="35.0">arm 3</text>
+<path d="M123.8 54 V196" fill="none" stroke="#6b707a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M216.2 54 V196" fill="none" stroke="#6b707a" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="128.8" y="60.0" font-size="12" font-weight="600" fill="#6b707a" font-style="italic" textLength="97.0">best arm changes</text>
+<text x="34.0" y="232.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="74.4">FEEDBACK</text>
+<text x="320.0" y="232.0" font-size="13" font-weight="600" fill="#6b707a" text-anchor="end" textLength="112.0">only B of T rounds</text>
+<rect x="36.0" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="44.1" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="52.2" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="60.3" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="68.4" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="76.5" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="84.6" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="92.7" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="100.8" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="108.9" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="117.0" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="125.1" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="133.2" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="141.3" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="149.4" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="157.5" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="165.6" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="173.7" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="181.8" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="189.9" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="198.0" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="206.1" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="214.2" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="222.3" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="230.4" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="238.5" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="246.6" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="254.7" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="262.8" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="270.9" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="279.0" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="287.1" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="295.2" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="303.3" y="244.0" width="6.6" height="22.0" rx="2" fill="#f2b544"/>
+<rect x="311.4" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="319.5" y="244.0" width="6.6" height="22.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="36.0" y="284.0" width="12.0" height="12.0" rx="2" fill="#f2b544"/>
+<text x="54.0" y="294.5" font-size="13" font-weight="400" fill="#3d4048" textLength="179.0">query round: reward observed</text>
+<rect x="36.0" y="304.0" width="12.0" height="12.0" rx="2" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<text x="54.0" y="314.5" font-size="13" font-weight="400" fill="#3d4048" textLength="175.0">other rounds: act, see nothing</text>
+<path d="M34 332 H320" fill="none" stroke="#ebe9e4" stroke-width="1"/>
+<text x="34.0" y="354.0" font-size="13.5" font-weight="600" fill="#1b1d22" textLength="224.0">The learner knows neither when the</text>
+<text x="34.0" y="373.0" font-size="13.5" font-weight="600" fill="#1b1d22" textLength="207.0">best arm changes nor how much.</text>
+<rect x="350.0" y="16.0" width="342.0" height="196.0" rx="14" fill="#eceffc"/>
+<text x="366.0" y="44.0" font-size="19" font-weight="700" fill="#1f309c" textLength="65.0">HYQUE</text>
+<text x="441.0" y="43.0" font-size="13" font-weight="600" fill="#2f45c5" font-style="italic" textLength="143.0">how to spend B queries</text>
+<circle cx="375" cy="68" r="9.5" fill="#2f45c5"/>
+<text x="375.0" y="72.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle" textLength="7.0">1</text>
+<text x="392.0" y="72.0" font-size="14.5" font-weight="700" fill="#1b1d22" textLength="99.0">BAQUE blocks</text>
+<text x="392.0" y="90.0" font-size="13" font-weight="400" fill="#3d4048" textLength="132.0">multi-scale exploration</text>
+<text x="392.0" y="107.0" font-size="13" font-weight="400" fill="#3d4048" textLength="142.0">on query rounds, robust</text>
+<text x="392.0" y="124.0" font-size="13" font-weight="400" fill="#3d4048" textLength="103.0">within every block</text>
+<circle cx="375" cy="150" r="9.5" fill="#2f45c5"/>
+<text x="375.0" y="154.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle" textLength="7.0">2</text>
+<text x="392.0" y="154.0" font-size="14.5" font-weight="700" fill="#1b1d22" textLength="135.0">On-demand top-up</text>
+<text x="392.0" y="172.0" font-size="13" font-weight="400" fill="#3d4048" textLength="146.0">if queries used fall below</text>
+<text x="392.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" textLength="4.0">(</text>
+<text x="396.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" font-style="italic" textLength="4.0">t</text>
+<text x="400.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" textLength="5.0">/</text>
+<text x="405.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" font-style="italic" textLength="7.0">T</text>
+<text x="412.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" textLength="11.0">) ·</text>
+<text x="427.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" font-style="italic" textLength="7.0">B</text>
+<text x="434.0" y="189.0" font-size="13" font-weight="400" fill="#3d4048" textLength="94.0">, add some now</text>
+<rect x="552.0" y="58.0" width="132.0" height="146.0" rx="8" fill="#ffffff"/>
+<path d="M560 196 L676 66" fill="none" stroke="#2f45c5" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="564.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" textLength="4.0">(</text>
+<text x="568.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" font-style="italic" textLength="5.0">t</text>
+<text x="573.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" textLength="5.0">/</text>
+<text x="578.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" font-style="italic" textLength="7.0">T</text>
+<text x="585.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" textLength="4.0">)</text>
+<text x="589.0" y="78.0" font-size="12" font-weight="600" fill="#2f45c5" font-style="italic" textLength="8.0">B</text>
+<path d="M560.0 196.0 L580.9 185.6 L580.9 172.6 L608.7 164.8 L608.7 141.4 L636.6 131.0 L636.6 110.2 L664.4 99.8 L664.4 79.0 L676.0 72.5" fill="none" stroke="#8a5a00" stroke-width="2.2"/>
+<path d="M580.9 185.6 V172.6" fill="none" stroke="#f2b544" stroke-width="4" stroke-linecap="round"/>
+<path d="M608.7 164.8 V141.4" fill="none" stroke="#f2b544" stroke-width="4" stroke-linecap="round"/>
+<path d="M636.6 131.0 V110.2" fill="none" stroke="#f2b544" stroke-width="4" stroke-linecap="round"/>
+<path d="M664.4 99.8 V79.0" fill="none" stroke="#f2b544" stroke-width="4" stroke-linecap="round"/>
+<text x="618.0" y="198.0" font-size="11.5" font-weight="600" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="26.0">time</text>
+<text x="676.0" y="166.0" font-size="12" font-weight="700" fill="#8a5a00" text-anchor="end" font-style="italic" textLength="43.0">top-ups</text>
+<rect x="350.0" y="222.0" width="342.0" height="162.0" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<text x="366.0" y="246.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="171.0">REGRET SPLITS IN TWO</text>
+<text x="366.0" y="274.0" font-size="14" font-weight="700" fill="#1b1d22" textLength="89.0">query rounds</text>
+<text x="570.0" y="274.0" font-size="16" font-weight="600" fill="#1f309c" textLength="17.0">Õ(</text>
+<text x="587.0" y="274.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="10.0">K</text>
+<text x="597.0" y="267.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="15.0">1/3</text>
+<text x="612.0" y="274.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="11.0">V</text>
+<text x="623.0" y="277.5" font-size="10.56" font-weight="600" fill="#1f309c" font-style="italic" textLength="6.0">T</text>
+<text x="629.0" y="267.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="15.0">1/3</text>
+<text x="644.0" y="274.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="10.0">B</text>
+<text x="654.0" y="267.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="17.0">2/3</text>
+<text x="671.0" y="274.0" font-size="16" font-weight="600" fill="#1f309c" textLength="5.0">)</text>
+<text x="366.0" y="306.0" font-size="14" font-weight="700" fill="#1b1d22" textLength="86.0">other rounds</text>
+<text x="548.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" textLength="17.0">Õ(</text>
+<text x="565.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="10.0">K</text>
+<text x="575.0" y="299.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="15.0">1/3</text>
+<text x="590.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="11.0">V</text>
+<text x="601.0" y="309.5" font-size="10.56" font-weight="600" fill="#1f309c" font-style="italic" textLength="6.0">T</text>
+<text x="607.0" y="299.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="15.0">1/3</text>
+<text x="622.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="9.0">T</text>
+<text x="635.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" textLength="7.0">/</text>
+<text x="646.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" font-style="italic" textLength="10.0">B</text>
+<text x="656.0" y="299.6" font-size="10.56" font-weight="600" fill="#1f309c" textLength="15.0">1/3</text>
+<text x="671.0" y="306.0" font-size="16" font-weight="600" fill="#1f309c" textLength="5.0">)</text>
+<path d="M366 322 H676" fill="none" stroke="#ebe9e4" stroke-width="1"/>
+<text x="366.0" y="346.0" font-size="13" font-weight="400" fill="#3d4048" textLength="193.0">the second term dominates since</text>
+<text x="563.0" y="346.0" font-size="13" font-weight="400" fill="#3d4048" font-style="italic" textLength="7.0">B</text>
+<text x="574.0" y="346.0" font-size="13" font-weight="400" fill="#3d4048" textLength="9.0">≤</text>
+<text x="587.0" y="346.0" font-size="13" font-weight="400" fill="#3d4048" font-style="italic" textLength="7.0">T</text>
+<text x="366.0" y="366.0" font-size="13" font-weight="400" fill="#3d4048" textLength="141.0">and sets the overall rate</text>
+<rect x="706.0" y="16.0" width="198.0" height="368.0" rx="14" fill="#f5f6fc"/>
+<text x="724.0" y="46.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="62.1">RESULTS</text>
+<text x="724.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" textLength="19.0">Õ(</text>
+<text x="743.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" font-style="italic" textLength="11.0">K</text>
+<text x="754.0" y="81.2" font-size="11.22" font-weight="700" fill="#2f45c5" textLength="17.0">1/3</text>
+<text x="771.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" font-style="italic" textLength="11.0">V</text>
+<text x="782.0" y="91.7" font-size="11.22" font-weight="700" fill="#2f45c5" font-style="italic" textLength="6.0">T</text>
+<text x="788.0" y="81.2" font-size="11.22" font-weight="700" fill="#2f45c5" textLength="17.0">1/3</text>
+<text x="805.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" font-style="italic" textLength="10.0">T</text>
+<text x="815.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" textLength="8.0">/</text>
+<text x="823.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" font-style="italic" textLength="11.0">B</text>
+<text x="834.0" y="81.2" font-size="11.22" font-weight="700" fill="#2f45c5" textLength="17.0">1/3</text>
+<text x="851.0" y="88.0" font-size="17" font-weight="700" fill="#2f45c5" textLength="6.0">)</text>
+<text x="724.0" y="109.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="122.0">dynamic regret with</text>
+<text x="724.0" y="126.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="131.0">a budget of B queries</text>
+<path d="M724 136.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="168.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="116.0">prior-free</text>
+<text x="724.0" y="189.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="142.0">needs no knowledge of</text>
+<text x="724.0" y="206.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="80.0">the drift level</text>
+<path d="M724 216.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="248.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="153.0">near-optimal</text>
+<text x="724.0" y="269.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="156.0">matches the lower bound</text>
+<text x="724.0" y="286.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="101.0">up to log factors</text>
+<path d="M724 296.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="328.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="63.0">B = T</text>
+<text x="724.0" y="349.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="116.0">recovers the classic</text>
+<text x="724.0" y="366.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="106.0">full-feedback rate</text>
+</svg>

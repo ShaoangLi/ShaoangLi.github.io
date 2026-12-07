@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>HiLight: an Emphasis Actor tags evidence spans in a long context for a frozen Solver LLM and is trained by RL from the task reward only</title>
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M1 1 L9 5 L1 9 z" fill="#2f45c5"/>
+  </marker>
+  <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M1 1 L9 5 L1 9 z" fill="#1f309c"/>
+  </marker>
+</defs>
+<rect x="18" y="16" width="432" height="246" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<rect x="34" y="30" width="26" height="24" rx="6" fill="#eceffc"/>
+<text x="47.0" y="47.5" font-size="15" font-weight="700" fill="#1f309c" text-anchor="middle" textLength="11.0">Q</text>
+<text x="70.0" y="48.0" font-size="15.5" font-weight="400" fill="#1b1d22" textLength="343.0">Rank candidate items for the user&#x27;s next purchase</text>
+<path d="M34 66 H434" stroke="#d9d6cf" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="34.0" y="90.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.4" textLength="69.8">CONTEXT</text>
+<text x="111.8" y="90.0" font-size="14" font-weight="400" fill="#6b707a" font-style="italic" textLength="159.0">long, noisy review history</text>
+<rect x="34" y="102" width="388" height="7" rx="3.5" fill="#e6e3dd"/>
+<rect x="34" y="116" width="352" height="7" rx="3.5" fill="#e6e3dd"/>
+<rect x="303.0" y="136" width="117.0" height="22" rx="4" fill="#fdf0d2"/>
+<rect x="303.0" y="156" width="117.0" height="2.5" rx="1.2" fill="#f2b544"/>
+<text x="34.0" y="152.0" font-size="16" font-weight="400" fill="#3d4048" textLength="228.0">“Great brush cleaner! Easy to use</text>
+<rect x="266.0" y="138" width="36.0" height="19" rx="4" fill="#f2b544"/>
+<text x="284.0" y="152.0" font-size="12.5" font-weight="700" fill="#1b1d22" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace" textLength="28.0">&lt;hl&gt;</text>
+<text x="306.0" y="152.0" font-size="16" font-weight="600" fill="#1b1d22" textLength="111.0">but it would be</text>
+<rect x="31.0" y="161" width="241.0" height="22" rx="4" fill="#fdf0d2"/>
+<rect x="31.0" y="181" width="241.0" height="2.5" rx="1.2" fill="#f2b544"/>
+<text x="34.0" y="177.0" font-size="16" font-weight="600" fill="#1b1d22" textLength="235.0">better if it had grips on the back</text>
+<rect x="273.0" y="163" width="43.0" height="19" rx="4" fill="#f2b544"/>
+<text x="294.5" y="177.0" font-size="12.5" font-weight="700" fill="#1b1d22" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace" textLength="35.0">&lt;/hl&gt;</text>
+<text x="320.0" y="177.0" font-size="16" font-weight="400" fill="#3d4048" textLength="84.0">so it doesn’t</text>
+<text x="34.0" y="202.0" font-size="16" font-weight="400" fill="#3d4048" textLength="173.0">move around the sink …”</text>
+<rect x="34" y="218" width="368" height="7" rx="3.5" fill="#e6e3dd"/>
+<rect x="34" y="232" width="316" height="7" rx="3.5" fill="#e6e3dd"/>
+<rect x="18" y="300" width="300" height="84" rx="14" fill="#2f45c5"/>
+<g transform="translate(34 312)"><rect x="0" y="20" width="22" height="6" rx="2" fill="#f2b544"/><path d="M5 16 L15 4 L21 9 L11 20 z" fill="#ffffff"/><path d="M3 20 L5 16 L11 20 z" fill="#f2b544"/></g>
+<text x="64.0" y="333.0" font-size="19" font-weight="700" fill="#ffffff" textLength="135.0">Emphasis Actor</text>
+<text x="302.0" y="332.0" font-size="13.5" font-weight="400" fill="#c9d0f5" text-anchor="end" textLength="70.0">small policy</text>
+<rect x="34" y="346" width="34" height="26" rx="6" fill="#4c5fd0"/>
+<text x="51.0" y="364" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">1</tspan></text>
+<rect x="75" y="346" width="34" height="26" rx="6" fill="#4c5fd0"/>
+<text x="92.0" y="364" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">2</tspan></text>
+<rect x="116" y="346" width="34" height="26" rx="6" fill="#f2b544"/>
+<text x="133.0" y="364" font-size="14" font-weight="600" fill="#1b1d22" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">3</tspan></text>
+<rect x="157" y="346" width="34" height="26" rx="6" fill="#f2b544"/>
+<text x="174.0" y="364" font-size="14" font-weight="600" fill="#1b1d22" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">4</tspan></text>
+<rect x="198" y="346" width="34" height="26" rx="6" fill="#4c5fd0"/>
+<text x="215.0" y="364" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">5</tspan></text>
+<rect x="239" y="346" width="34" height="26" rx="6" fill="#4c5fd0"/>
+<text x="256.0" y="364" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" font-style="italic">x<tspan font-size="10" dy="3">6</tspan></text>
+<text x="282.0" y="364.0" font-size="15" font-weight="700" fill="#ffffff" textLength="24.0">≤ γ</text>
+<path d="M138 300 V268" fill="none" stroke="#2f45c5" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="150.0" y="288.0" font-size="14" font-weight="400" fill="#6b707a" textLength="256.0">inserts tags on ≤ γ spans, deletes nothing</text>
+<rect x="486" y="30" width="210" height="96" rx="14" fill="#eceffc" stroke="#2f45c5" stroke-width="1.4"/>
+<g transform="translate(502 47)"><path d="M5 11 V7 a6 6 0 0 1 12 0 V11" fill="none" stroke="#1f309c" stroke-width="2.6"/><rect x="1" y="10" width="20" height="16" rx="3.5" fill="#1f309c"/><circle cx="11" cy="18" r="2.4" fill="#ffffff"/></g>
+<text x="532.0" y="68.0" font-size="19" font-weight="700" fill="#1f309c" textLength="99.0">Solver LLM</text>
+<text x="502.0" y="94.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="165.0">frozen: needs no gradients,</text>
+<text x="502.0" y="112.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="119.0">logits or activations</text>
+<path d="M450 76 H480" fill="none" stroke="#2f45c5" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="468.0" y="68.0" font-size="15" font-weight="600" fill="#1f309c" text-anchor="middle">X̂</text>
+<path d="M591.0 126 V162" fill="none" stroke="#2f45c5" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="526" y="168" width="120" height="34" rx="17" fill="#ffffff" stroke="#2f45c5" stroke-width="1.4"/>
+<text x="586.0" y="191.0" font-size="15.5" font-weight="600" fill="#1b1d22" text-anchor="middle" textLength="62.0">output y</text>
+<path d="M591.0 202 V240" fill="none" stroke="#2f45c5" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="486" y="246" width="210" height="70" rx="14" fill="#ffffff" stroke="#1f309c" stroke-width="1.6"/>
+<text x="591.0" y="276.0" font-size="18" font-weight="700" fill="#1f309c" text-anchor="middle" textLength="133.0">Reward R(y, y*)</text>
+<text x="591.0" y="298.0" font-size="13.5" font-weight="400" fill="#6b707a" text-anchor="middle" textLength="142.0">HR@10, NDCG, F1, EM</text>
+<path d="M591.0 316 V342 H324" fill="none" stroke="#1f309c" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+<text x="454.5" y="332.0" font-size="13.5" font-weight="600" fill="#1f309c" text-anchor="middle" textLength="199.0">grouped policy-gradient update</text>
+<text x="454.5" y="364.0" font-size="13.5" font-weight="400" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="226.0">task reward only, no evidence labels</text>
+<rect x="706" y="16" width="198" height="368" rx="14" fill="#f5f6fc"/>
+<text x="724.0" y="46.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.4" textLength="62.8">RESULTS</text>
+<text x="724.0" y="88.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="89.0">+27.5%</text>
+<text x="724.0" y="109.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="127.0">HR@10 over manual</text>
+<text x="724.0" y="126.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="119.0">instruction (Beauty)</text>
+<path d="M724 136 H886" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="168.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="89.0">+10.8%</text>
+<text x="724.0" y="189.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="123.0">NDCG@10 over the</text>
+<text x="724.0" y="206.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="111.0">strongest baseline</text>
+<path d="M724 216 H886" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="248.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="83.0">0.78 F1</text>
+<text x="724.0" y="269.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="122.0">overlap with human</text>
+<text x="724.0" y="286.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="124.0">supporting evidence</text>
+<path d="M724 296 H886" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="328.0" font-size="25" font-weight="700" fill="#1f309c" textLength="112.0">zero-shot</text>
+<text x="724.0" y="349.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="112.0">transfer to unseen</text>
+<text x="724.0" y="366.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="98.0">Solvers, incl. API</text>
+</svg>

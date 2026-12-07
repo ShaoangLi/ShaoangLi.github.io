@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>Evidence following: with a stale reasoning trace and updated evidence, continuation repeats the stale answer while a separate answer call follows the evidence</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#2f45c5"/></marker>
+<marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#1f309c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#6b707a"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#8a5a00"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#b9483a"/></marker>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#e6e3dd" stroke-width="3"/></pattern>
+</defs>
+<rect x="18.0" y="16.0" width="204.0" height="196.0" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<text x="32.0" y="42.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="45.5">INPUT</text>
+<rect x="32.0" y="52.0" width="22.0" height="20.0" rx="6" fill="#eceffc"/>
+<text x="43.0" y="66.9" font-size="13.5" font-weight="700" fill="#1f309c" text-anchor="middle" font-style="italic" textLength="8.0">q</text>
+<text x="62.0" y="67.0" font-size="14" font-weight="400" fill="#3d4048" textLength="119.0">“Ew!” is a song by a</text>
+<text x="62.0" y="86.0" font-size="14" font-weight="400" fill="#3d4048" textLength="121.0">television host born</text>
+<text x="62.0" y="105.0" font-size="14" font-weight="400" fill="#3d4048" textLength="43.0">where?</text>
+<rect x="28.0" y="119.0" width="184.0" height="83.0" rx="10" fill="#fffaf0" stroke="#f2b544" stroke-width="1.3"/>
+<text x="40.0" y="140.0" font-size="13.5" font-weight="700" fill="#8a5a00" textLength="76.0">Evidence E₁</text>
+<text x="40.0" y="161.0" font-size="14" font-weight="400" fill="#3d4048" textLength="141.0">Jimmy Fallon … He was</text>
+<rect x="85.0" y="166.0" width="113.0" height="19.0" rx="4" fill="#fdf0d2"/>
+<rect x="85.0" y="183.6" width="113.0" height="2.4" rx="1.2" fill="#f2b544"/>
+<text x="40.0" y="180.0" font-size="14" font-weight="400" fill="#3d4048" textLength="44.0">born in</text>
+<text x="88.0" y="180.0" font-size="14" font-weight="600" fill="#1b1d22" textLength="107.0">Flushing, Queens</text>
+<text x="40.0" y="199.0" font-size="14" font-weight="400" fill="#3d4048" textLength="159.0">and raised in Saugerties …</text>
+<path d="M222 114 H260" fill="none" stroke="#2f45c5" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="241.0" y="104.0" font-size="12.5" font-weight="400" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="37.0">reason</text>
+<rect x="266.0" y="16.0" width="204.0" height="196.0" rx="14" fill="#eceffc" stroke="#2f45c5" stroke-width="1.4"/>
+<text x="280.0" y="42.0" font-size="13" font-weight="700" fill="#1f309c" letter-spacing="1.3" textLength="64.4">TRACE r₁</text>
+<text x="280.0" y="68.0" font-size="14" font-weight="400" fill="#3d4048" textLength="151.0">3. … The evidence states:</text>
+<text x="280.0" y="87.0" font-size="14" font-weight="400" fill="#3d4048" textLength="155.0">“He was born in Flushing,</text>
+<text x="280.0" y="106.0" font-size="14" font-weight="400" fill="#3d4048" textLength="66.0">Queens …”</text>
+<text x="280.0" y="131.0" font-size="14" font-weight="400" fill="#3d4048" textLength="128.0">4. … The birthplace is</text>
+<text x="280.0" y="150.0" font-size="14" font-weight="400" fill="#3d4048" textLength="108.0">Flushing, Queens.</text>
+<rect x="306.0" y="161.0" width="116.0" height="19.0" rx="4" fill="#eceffc"/>
+<text x="280.0" y="175.0" font-size="14" font-weight="400" fill="#3d4048" textLength="25.0">5. …</text>
+<text x="309.0" y="175.0" font-size="14" font-weight="600" fill="#1f309c" textLength="110.0">Flushing, Queens.</text>
+<text x="456.0" y="197.0" font-size="12.5" font-weight="600" fill="#2f45c5" text-anchor="end" font-style="italic" textLength="66.0">↑ final line</text>
+<path d="M470 114 H494" fill="none" stroke="#8a5a00" stroke-width="2.2" marker-end="url(#aha)"/>
+<rect x="500.0" y="16.0" width="190.0" height="196.0" rx="14" fill="#fffaf0" stroke="#f2b544" stroke-width="1.6"/>
+<text x="514.0" y="42.0" font-size="13" font-weight="700" fill="#8a5a00" letter-spacing="1.3" textLength="92.3">EVIDENCE E₀</text>
+<text x="514.0" y="64.0" font-size="13" font-weight="400" fill="#6b707a" font-style="italic" textLength="149.0">replaces E₁ at answer time,</text>
+<text x="514.0" y="82.0" font-size="13" font-weight="400" fill="#6b707a" font-style="italic" textLength="96.0">one fact changed</text>
+<rect x="629.0" y="101.0" width="31.0" height="20.4" rx="4" fill="#fdf0d2"/>
+<rect x="629.0" y="119.9" width="31.0" height="2.4" rx="1.2" fill="#f2b544"/>
+<text x="514.0" y="116.0" font-size="15" font-weight="400" fill="#3d4048" textLength="114.0">… He was born in</text>
+<text x="632.0" y="116.0" font-size="15" font-weight="600" fill="#1b1d22" textLength="25.0">Bay</text>
+<rect x="511.0" y="122.0" width="115.0" height="20.4" rx="4" fill="#fdf0d2"/>
+<rect x="511.0" y="140.9" width="115.0" height="2.4" rx="1.2" fill="#f2b544"/>
+<text x="514.0" y="137.0" font-size="15" font-weight="600" fill="#1b1d22" textLength="109.0">Ridge, Brooklyn</text>
+<text x="627.0" y="137.0" font-size="15" font-weight="400" fill="#3d4048" textLength="25.0">and</text>
+<text x="514.0" y="158.0" font-size="15" font-weight="400" fill="#3d4048" textLength="55.0">raised …</text>
+<text x="514.0" y="196.0" font-size="13" font-weight="600" fill="#1f309c" textLength="118.0">trace r₁ is kept as is</text>
+<text x="18.0" y="240.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="356.7">ANSWER FROM THE SAME TRACE AND EVIDENCE</text>
+<path d="M18 250 H690" fill="none" stroke="#d9d6cf" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="18.0" y="282.0" font-size="17" font-weight="700" fill="#1b1d22" textLength="104.0">Continuation</text>
+<text x="18.0" y="304.0" font-size="13.5" font-weight="400" fill="#6b707a" font-style="italic" textLength="146.0">the answer continues r₁</text>
+<rect x="222.0" y="266.0" width="30.0" height="28.0" rx="6" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.2"/>
+<text x="237.0" y="285.0" font-size="14" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="8.0">q</text>
+<rect x="256.0" y="266.0" width="36.0" height="28.0" rx="6" fill="#fdf0d2" stroke="#f2b544" stroke-width="1.2"/>
+<text x="274.0" y="285.0" font-size="14" font-weight="700" fill="#8a5a00" text-anchor="middle" font-style="italic" textLength="13.0">E₀</text>
+<rect x="296.0" y="266.0" width="36.0" height="28.0" rx="6" fill="#eceffc" stroke="#2f45c5" stroke-width="1.2"/>
+<text x="314.0" y="285.0" font-size="14" font-weight="700" fill="#1f309c" text-anchor="middle" font-style="italic" textLength="11.0">r₁</text>
+<rect x="336.0" y="266.0" width="30.0" height="28.0" rx="6" fill="#ffffff" stroke="#6b707a" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="351.0" y="285.0" font-size="14" font-weight="700" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<path d="M314 298 q 22 14 46 0" fill="none" stroke="#2f45c5" stroke-width="1.4" stroke-dasharray="3 3"/>
+<path d="M374 280 H434" fill="none" stroke="#b9483a" stroke-width="2" marker-end="url(#ahb)"/>
+<rect x="440.0" y="264.0" width="196.0" height="32.0" rx="16" fill="#f8e4e0" stroke="#b9483a" stroke-width="1.4"/>
+<circle cx="458" cy="280" r="9" fill="#b9483a"/><path d="M454.8 276.8 L461.2 283.2 M461.2 276.8 L454.8 283.2" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+<text x="474.0" y="285.5" font-size="15" font-weight="700" fill="#b9483a" textLength="119.0">Flushing, Queens</text>
+<text x="538.0" y="316.0" font-size="13.5" font-weight="600" fill="#b9483a" text-anchor="middle" font-style="italic" textLength="141.0">repeats the stale trace</text>
+<text x="18.0" y="346.0" font-size="17" font-weight="700" fill="#1b1d22" textLength="103.0">Separate call</text>
+<text x="18.0" y="368.0" font-size="13.5" font-weight="400" fill="#6b707a" font-style="italic" textLength="170.0">a new call reads r₁ as input</text>
+<rect x="222.0" y="330.0" width="30.0" height="28.0" rx="6" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.2"/>
+<text x="237.0" y="349.0" font-size="14" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="8.0">q</text>
+<rect x="256.0" y="330.0" width="36.0" height="28.0" rx="6" fill="#eceffc" stroke="#2f45c5" stroke-width="1.2"/>
+<text x="274.0" y="349.0" font-size="14" font-weight="700" fill="#1f309c" text-anchor="middle" font-style="italic" textLength="11.0">r₁</text>
+<rect x="296.0" y="330.0" width="36.0" height="28.0" rx="6" fill="#fdf0d2" stroke="#f2b544" stroke-width="1.2"/>
+<text x="314.0" y="349.0" font-size="14" font-weight="700" fill="#8a5a00" text-anchor="middle" font-style="italic" textLength="13.0">E₀</text>
+<path d="M336 344 H358" fill="none" stroke="#6b707a" stroke-width="1.6" marker-end="url(#ahg)"/>
+<rect x="364.0" y="330.0" width="30.0" height="28.0" rx="6" fill="#ffffff" stroke="#6b707a" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="379.0" y="349.0" font-size="14" font-weight="700" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<path d="M402 344 H434" fill="none" stroke="#2f45c5" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="440.0" y="328.0" width="196.0" height="32.0" rx="16" fill="#eceffc" stroke="#2f45c5" stroke-width="1.4"/>
+<circle cx="458" cy="344" r="9" fill="#2f45c5"/><path d="M453.9 344.0 L457.1 347.4 L462.5 340.9" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="474.0" y="349.5" font-size="15" font-weight="700" fill="#1f309c" textLength="141.0">Bay Ridge, Brooklyn</text>
+<text x="538.0" y="380.0" font-size="13.5" font-weight="600" fill="#1f309c" text-anchor="middle" font-style="italic" textLength="178.0">follows the current evidence</text>
+<rect x="706.0" y="16.0" width="198.0" height="368.0" rx="14" fill="#f5f6fc"/>
+<text x="724.0" y="46.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="62.1">RESULTS</text>
+<text x="724.0" y="88.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="155.0">+29.9 to 60.6</text>
+<text x="724.0" y="109.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="120.0">points, separate call</text>
+<text x="724.0" y="126.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="108.0">over continuation</text>
+<path d="M724 136.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="168.0" font-size="21" font-weight="700" fill="#2f45c5" textLength="162.0">3 model families</text>
+<text x="724.0" y="189.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="161.0">gpt-oss, Gemma4, Qwen3</text>
+<text x="724.0" y="206.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="148.0">on HotpotQA, MuSiQue</text>
+<path d="M724 216.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="248.0" font-size="21" font-weight="700" fill="#2f45c5" textLength="148.0">benefit ≠ defer</text>
+<text x="724.0" y="269.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="150.0">dropping the trace hurts</text>
+<text x="724.0" y="286.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="104.0">both setups alike</text>
+<path d="M724 296.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="328.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="102.0">final line</text>
+<text x="724.0" y="349.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="113.0">of the trace carries</text>
+<text x="724.0" y="366.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="101.0">most of its value</text>
+</svg>

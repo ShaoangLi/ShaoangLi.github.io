@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>LLM voting under a fixed call budget: a discovered correct answer stays recoverable only inside its conversion window; locking stops once a single winner is reachable</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#2f45c5"/></marker>
+<marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#1f309c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#6b707a"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#8a5a00"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#b9483a"/></marker>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#e6e3dd" stroke-width="3"/></pattern>
+</defs>
+<rect x="18.0" y="16.0" width="450.0" height="284.0" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<text x="34.0" y="42.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="179.3">VOTES AS CALLS ARRIVE</text>
+<text x="452.0" y="42.0" font-size="13" font-weight="600" fill="#6b707a" text-anchor="end" textLength="114.0">budget B = 16 calls</text>
+<rect x="330.1" y="86.0" width="121.9" height="164.0" rx="0" fill="#f8e4e0" opacity="0.75"/>
+<text x="335.1" y="101.0" font-size="12.5" font-weight="600" fill="#b9483a" font-style="italic" textLength="108.0">gold unreachable</text>
+<rect x="378.9" y="210" width="73.1" height="40" fill="url(#hatch)" stroke="#6b707a" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="415.4" y="227.0" font-size="12.5" font-weight="700" fill="#1b1d22" text-anchor="middle" textLength="38.0">3 calls</text>
+<text x="415.4" y="242.0" font-size="12.5" font-weight="700" fill="#1b1d22" text-anchor="middle" textLength="35.0">saved</text>
+<path d="M62 250.0 H452" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<text x="54.0" y="254.5" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="6.0">0</text>
+<path d="M62 217.2 H452" fill="none" stroke="#efede8" stroke-width="1"/>
+<text x="54.0" y="221.7" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="6.0">2</text>
+<path d="M62 184.4 H452" fill="none" stroke="#efede8" stroke-width="1"/>
+<text x="54.0" y="188.9" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="6.0">4</text>
+<path d="M62 151.6 H452" fill="none" stroke="#efede8" stroke-width="1"/>
+<text x="54.0" y="156.1" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="6.0">6</text>
+<path d="M62 118.8 H452" fill="none" stroke="#efede8" stroke-width="1"/>
+<text x="54.0" y="123.3" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="6.0">8</text>
+<path d="M62 86.0 H452" fill="none" stroke="#efede8" stroke-width="1"/>
+<text x="54.0" y="90.5" font-size="12" font-weight="400" fill="#6b707a" text-anchor="end" textLength="12.0">10</text>
+<text x="86.4" y="267.0" font-size="12" font-weight="400" fill="#6b707a" text-anchor="middle" textLength="6.0">1</text>
+<text x="159.5" y="267.0" font-size="12" font-weight="400" fill="#6b707a" text-anchor="middle" textLength="6.0">4</text>
+<text x="257.0" y="267.0" font-size="12" font-weight="400" fill="#6b707a" text-anchor="middle" textLength="6.0">8</text>
+<text x="452.0" y="267.0" font-size="12" font-weight="400" fill="#6b707a" text-anchor="middle" textLength="12.0">16</text>
+<text x="257.0" y="284.0" font-size="12.5" font-weight="400" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="85.0">completed calls</text>
+<text x="30" y="168" font-size="12.5" font-style="italic" fill="#6b707a" text-anchor="middle" transform="rotate(-90 30 168)">votes</text>
+<path d="M110.8 233.6 H135.1 H159.5 H183.9 H208.2 V217.2 H232.6 H257.0 V200.8 H281.4 H305.8 H330.1 V184.4 H354.5 H378.9" fill="none" stroke="#b8b5ad" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M378.9 184.4 H403.2 H427.6 V168.0 H452.0" fill="none" stroke="#b8b5ad" stroke-width="2.2" stroke-linecap="round" opacity="0.3"/>
+<path d="M62.0 250.0 H86.4 V233.6 H110.8 H135.1 V217.2 H159.5 V200.8 H183.9 H208.2 H232.6 V184.4 H257.0 H281.4 V168.0 H305.8 V151.6 H330.1 H354.5 V135.2 H378.9 V118.8" fill="none" stroke="#3d4048" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M378.9 118.8 H403.2 H427.6 H452.0 V102.4" fill="none" stroke="#3d4048" stroke-width="2.6" stroke-linecap="round" opacity="0.3"/>
+<path d="M183.9 233.6 H208.2 H232.6 H257.0 H281.4 H305.8 H330.1 H354.5 H378.9" fill="none" stroke="#2f45c5" stroke-width="4" stroke-linecap="round"/>
+<path d="M378.9 233.6 H403.2 V217.2 H427.6 H452.0" fill="none" stroke="#2f45c5" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+<circle cx="183.9" cy="233.6" r="6" fill="#ffffff" stroke="#2f45c5" stroke-width="2.6"/>
+<text x="185.9" y="257.6" font-size="12.5" font-weight="600" fill="#1f309c" text-anchor="middle" textLength="96.0">gold discovered</text>
+<path d="M183.9 116 V110 H330.1 V116" fill="none" stroke="#2f45c5" stroke-width="1.8"/>
+<text x="257.0" y="104.0" font-size="12.5" font-weight="700" fill="#2f45c5" text-anchor="middle" textLength="119.0">conversion window</text>
+<path d="M378.9 108 V255" fill="none" stroke="#1b1d22" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="378.9" y="267.0" font-size="12.5" font-weight="700" fill="#1b1d22" text-anchor="middle" textLength="25.0">lock</text>
+<path d="M34 62 H56" fill="none" stroke="#2f45c5" stroke-width="4" stroke-linecap="round"/>
+<text x="62.0" y="66.0" font-size="12.5" font-weight="400" fill="#6b707a" textLength="72.0">gold answer</text>
+<path d="M152.0 62 H174.0" fill="none" stroke="#3d4048" stroke-width="2.6" stroke-linecap="round"/>
+<text x="180.0" y="66.0" font-size="12.5" font-weight="400" fill="#6b707a" textLength="84.0">leading wrong</text>
+<path d="M282.0 62 H304.0" fill="none" stroke="#b8b5ad" stroke-width="2.2" stroke-linecap="round"/>
+<text x="310.0" y="66.0" font-size="12.5" font-weight="400" fill="#6b707a" textLength="72.0">other wrong</text>
+<rect x="18.0" y="312.0" width="450.0" height="72.0" rx="14" fill="#eceffc"/>
+<text x="34.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" textLength="130.0">gold is reachable</text>
+<text x="172.0" y="340.0" font-size="16" font-weight="700" fill="#1f309c" textLength="10.0">⇔</text>
+<text x="190.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" textLength="64.0">calls left</text>
+<text x="258.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" font-style="italic" textLength="6.0">r</text>
+<text x="268.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" textLength="11.0">≥</text>
+<text x="283.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" font-style="italic" textLength="8.0">L</text>
+<text x="291.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" textLength="6.0">(</text>
+<text x="297.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" font-style="italic" textLength="9.0">v</text>
+<text x="306.0" y="340.0" font-size="15.5" font-weight="700" fill="#1f309c" textLength="6.0">)</text>
+<text x="34.0" y="366.0" font-size="13.5" font-weight="400" fill="#3d4048" font-style="italic" textLength="6.0">L</text>
+<text x="40.0" y="366.0" font-size="13.5" font-weight="400" fill="#3d4048" textLength="4.0">(</text>
+<text x="44.0" y="366.0" font-size="13.5" font-weight="400" fill="#3d4048" font-style="italic" textLength="7.0">v</text>
+<text x="51.0" y="366.0" font-size="13.5" font-weight="400" fill="#3d4048" textLength="356.0">): votes gold still needs to take the lead, tie-break included</text>
+<rect x="486.0" y="16.0" width="206.0" height="368.0" rx="14" fill="#ffffff" stroke="#d9d6cf" stroke-width="1.4"/>
+<text x="500.0" y="42.0" font-size="14.5" font-weight="700" fill="#1b1d22" textLength="145.0">Observed candidates</text>
+<text x="500.0" y="61.0" font-size="13" font-weight="600" fill="#2f45c5" font-style="italic" textLength="102.0">can only expand</text>
+<text x="500.0" y="90.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="32.0">N = 1</text>
+<rect x="550.0" y="74.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="89.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<text x="500.0" y="120.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="34.0">N = 2</text>
+<rect x="550.0" y="104.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="119.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<rect x="578.0" y="104.0" width="24.0" height="22.0" rx="5" fill="#d4d1ca"/>
+<text x="590.0" y="119.5" font-size="13" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="6.0">c</text>
+<text x="500.0" y="150.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="34.0">N = 5</text>
+<rect x="550.0" y="134.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="149.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<rect x="578.0" y="134.0" width="24.0" height="22.0" rx="5" fill="#d4d1ca"/>
+<text x="590.0" y="149.5" font-size="13" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="6.0">c</text>
+<rect x="606.0" y="134.0" width="24.0" height="22.0" rx="5" fill="#2f45c5"/>
+<text x="618.0" y="149.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">g</text>
+<text x="500.0" y="186.0" font-size="14.5" font-weight="700" fill="#1b1d22" textLength="130.0">Reachable winners</text>
+<text x="500.0" y="205.0" font-size="13" font-weight="600" fill="#2f45c5" font-style="italic" textLength="106.0">can only contract</text>
+<text x="500.0" y="234.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="32.0">N = 1</text>
+<rect x="550.0" y="218.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="233.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<rect x="578.0" y="218.0" width="24.0" height="22.0" rx="5" fill="#d4d1ca"/>
+<text x="590.0" y="233.5" font-size="13" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="6.0">c</text>
+<rect x="606.0" y="218.0" width="24.0" height="22.0" rx="5" fill="#2f45c5"/>
+<text x="618.0" y="233.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">g</text>
+<rect x="634.0" y="218.0" width="30.0" height="22.0" rx="5" fill="#ffffff" stroke="#6b707a" stroke-width="1.1" stroke-dasharray="3 2"/>
+<text x="649.0" y="233.5" font-size="13" font-weight="700" fill="#6b707a" text-anchor="middle" font-style="italic" textLength="12.0">…</text>
+<text x="500.0" y="264.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="37.0">N = 11</text>
+<rect x="550.0" y="248.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="263.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<rect x="578.0" y="248.0" width="24.0" height="22.0" rx="5" fill="#d4d1ca"/>
+<text x="590.0" y="263.5" font-size="13" font-weight="700" fill="#1b1d22" text-anchor="middle" font-style="italic" textLength="6.0">c</text>
+<text x="500.0" y="294.0" font-size="12.5" font-weight="600" fill="#6b707a" textLength="39.0">N = 13</text>
+<rect x="550.0" y="278.0" width="24.0" height="22.0" rx="5" fill="#3d4048"/>
+<text x="562.0" y="293.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-style="italic" textLength="8.0">a</text>
+<text x="582.0" y="294.0" font-size="12.5" font-weight="700" fill="#1b1d22" font-style="italic" textLength="39.0">→ lock</text>
+<path d="M500 172 H678" fill="none" stroke="#ebe9e4" stroke-width="1"/>
+<text x="500.0" y="342.0" font-size="13" font-weight="400" fill="#6b707a" textLength="150.0">one reachable winner left:</text>
+<text x="500.0" y="360.0" font-size="13" font-weight="600" fill="#1b1d22" textLength="164.0">the output is fixed, so stop</text>
+<text x="500.0" y="376.0" font-size="13" font-weight="400" fill="#6b707a" textLength="156.0">sampling (gold-free check)</text>
+<rect x="706.0" y="16.0" width="198.0" height="368.0" rx="14" fill="#f5f6fc"/>
+<text x="724.0" y="46.0" font-size="13" font-weight="700" fill="#6b707a" letter-spacing="1.3" textLength="62.1">RESULTS</text>
+<text x="724.0" y="88.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="117.0">28 to 30%</text>
+<text x="724.0" y="109.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="164.0">fewer calls at B = 16, every</text>
+<text x="724.0" y="126.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="155.0">fixed-budget output kept</text>
+<path d="M724 136.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="168.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="111.0">+21.1 pts</text>
+<text x="724.0" y="189.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="138.0">plurality accuracy from</text>
+<text x="724.0" y="206.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="124.0">permuting the input</text>
+<path d="M724 216.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="248.0" font-size="21" font-weight="700" fill="#2f45c5" textLength="144.0">after discovery</text>
+<text x="724.0" y="269.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="146.0">most unselected correct</text>
+<text x="724.0" y="286.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="150.0">answers lose reachability</text>
+<path d="M724 296.0 H886" fill="none" stroke="#dcdff0" stroke-width="1"/>
+<text x="724.0" y="328.0" font-size="25" font-weight="700" fill="#2f45c5" textLength="63.0">exact</text>
+<text x="724.0" y="349.0" font-size="13.5" font-weight="400" fill="#1b1d22" textLength="141.0">finite-horizon win odds</text>
+<text x="724.0" y="366.0" font-size="13.5" font-weight="400" fill="#6b707a" textLength="156.0">under an iid response law</text>
+</svg>
