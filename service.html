@@ -12,69 +12,100 @@
     <meta property="og:description" content="Professional service, talks, and teaching of Shaoang Li: Area Chair for ICML 2027 and ICLR 2027; reviewer for NeurIPS, ICML, ICLR, and TMLR; program committee member for AAAI, IJCAI, and ECAI.">
     <meta property="og:url" content="https://shaoangli.github.io/service.html">
     <meta property="og:image" content="https://shaoangli.github.io/p2.jpg">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="header-inner">
-                <h1>Shaoang Li</h1>
-                <div class="subtitle">Postdoctoral Researcher, AI Innovation Institute (AI3)</div>
-                <div class="contact">
-                    <span>Stony Brook University</span>
-                    <span><a href="mailto:shaoang.li@stonybrook.edu">shaoang.li@stonybrook.edu</a></span>
-                    <span><a href="https://scholar.google.com/citations?user=TJZXwj0AAAAJ">Google Scholar</a></span>
-                    <span><a href="Shaoang_Li_CV.pdf">CV</a></span>
-                </div>
-            </div>
-        </header>
-
-        <nav>
-            <div class="nav-inner">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="index.html">Shaoang Li</a>
+            <nav class="nav">
                 <a href="index.html">Home</a>
                 <a href="publications.html">Publications</a>
                 <a href="experience.html">Experience</a>
                 <a href="service.html" class="active">Service</a>
+                <a href="Shaoang_Li_CV.pdf" class="nav-cv">CV</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <h1>Service</h1>
+            <p class="lede">Professional service, talks, and teaching.</p>
+        </div>
+
+        <!-- Professional Service -->
+        <section class="section">
+            <div class="section-head"><h2>Professional Service</h2></div>
+            <div class="service-grid">
+                <div class="service-card lead">
+                    <h3>Area Chair</h3>
+                    <div class="chips"><span>ICML 2027</span><span>ICLR 2027</span></div>
+                </div>
+                <div class="service-card">
+                    <h3>Reviewer</h3>
+                    <div class="chips"><span>NeurIPS</span><span>ICML</span><span>ICLR</span><span>TMLR</span></div>
+                </div>
+                <div class="service-card">
+                    <h3>Program Committee</h3>
+                    <div class="chips"><span>AAAI</span><span>IJCAI</span><span>ECAI</span></div>
+                </div>
             </div>
-        </nav>
+        </section>
 
-        <main>
-            <!-- Professional Service -->
-            <section>
-                <h2>Professional Service</h2>
-                <div class="service-row"><strong>Area Chair:</strong> ICML 2027, ICLR 2027</div>
-                <div class="service-row"><strong>Reviewer:</strong> NeurIPS, ICML, ICLR, TMLR</div>
-                <div class="service-row"><strong>Program Committee:</strong> AAAI, IJCAI, ECAI</div>
-            </section>
-
+        <div class="cols">
             <!-- Talks -->
-            <section>
-                <h2>Talks</h2>
-                <div class="timeline-item">
-                    <span class="period">2023</span>
-                    <div class="title">Optimal Strategies Selection under Knapsack Constraints</div>
-                    <div class="detail">Computer Science College Graduate Academic Forum, USTC</div>
-                </div>
-                <div class="timeline-item">
-                    <span class="period">2022</span>
-                    <div class="title">Online Pricing with Limited Supply and Time-Sensitive Valuations</div>
-                    <div class="detail">INFOCOM 2022</div>
-                </div>
+            <section class="section">
+                <div class="section-head"><h2>Talks</h2></div>
+                <ol class="timeline">
+                    <li>
+                        <div class="tl-period">2023</div>
+                        <div class="tl-title">Optimal Strategies Selection under Knapsack Constraints</div>
+                        <div class="tl-detail">Computer Science College Graduate Academic Forum, USTC</div>
+                    </li>
+                    <li>
+                        <div class="tl-period">2022</div>
+                        <div class="tl-title">Online Pricing with Limited Supply and Time-Sensitive Valuations</div>
+                        <div class="tl-detail">INFOCOM 2022</div>
+                    </li>
+                </ol>
             </section>
 
             <!-- Teaching -->
-            <section>
-                <h2>Teaching</h2>
-                <div class="timeline-item">
-                    <span class="period">Fall 2021</span>
-                    <div class="detail">Teaching Assistant, Fundamentals of Algorithmics, USTC</div>
-                </div>
-                <div class="timeline-item">
-                    <span class="period">Fall 2020</span>
-                    <div class="detail">Teaching Assistant, Fundamentals of Algorithmics, USTC</div>
-                </div>
+            <section class="section">
+                <div class="section-head"><h2>Teaching</h2></div>
+                <ol class="timeline">
+                    <li>
+                        <div class="tl-period">Fall 2021</div>
+                        <div class="tl-detail">Teaching Assistant, Fundamentals of Algorithmics, USTC</div>
+                    </li>
+                    <li>
+                        <div class="tl-period">Fall 2020</div>
+                        <div class="tl-detail">Teaching Assistant, Fundamentals of Algorithmics, USTC</div>
+                    </li>
+                </ol>
             </section>
-        </main>
-    </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Shaoang Li &middot; Stony Brook University</span>
+            <div class="footer-links">
+                <a href="mailto:shaoang.li@stonybrook.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://scholar.google.com/citations?user=TJZXwj0AAAAJ" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+                <a href="https://orcid.org/0000-0002-4025-5580" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+                <a href="https://github.com/ShaoangLi" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="Shaoang_Li_CV.pdf" aria-label="CV"><i class="ai ai-cv"></i></a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

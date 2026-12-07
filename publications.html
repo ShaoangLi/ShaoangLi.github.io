@@ -12,150 +12,219 @@
     <meta property="og:description" content="Publications of Shaoang Li, Postdoctoral Researcher at Stony Brook University: papers at NeurIPS, ICML, ICLR, MobiHoc, INFOCOM, IJCAI, and AAAI on multi-armed bandits, online learning, and systems for large language models, with links to each paper.">
     <meta property="og:url" content="https://shaoangli.github.io/publications.html">
     <meta property="og:image" content="https://shaoangli.github.io/p2.jpg">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="header-inner">
-                <h1>Shaoang Li</h1>
-                <div class="subtitle">Postdoctoral Researcher, AI Innovation Institute (AI3)</div>
-                <div class="contact">
-                    <span>Stony Brook University</span>
-                    <span><a href="mailto:shaoang.li@stonybrook.edu">shaoang.li@stonybrook.edu</a></span>
-                    <span><a href="https://scholar.google.com/citations?user=TJZXwj0AAAAJ">Google Scholar</a></span>
-                    <span><a href="Shaoang_Li_CV.pdf">CV</a></span>
-                </div>
-            </div>
-        </header>
-
-        <nav>
-            <div class="nav-inner">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="index.html">Shaoang Li</a>
+            <nav class="nav">
                 <a href="index.html">Home</a>
                 <a href="publications.html" class="active">Publications</a>
                 <a href="experience.html">Experience</a>
                 <a href="service.html">Service</a>
+                <a href="Shaoang_Li_CV.pdf" class="nav-cv">CV</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <h1>Publications</h1>
+            <p class="lede">* Equal contribution. My name is shown in bold. See also <a href="https://scholar.google.com/citations?user=TJZXwj0AAAAJ">Google Scholar</a>.</p>
+        </div>
+
+        <section class="section">
+            <div class="section-head"><h2>Recent Preprints</h2></div>
+            <div class="pub-list">
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge pre">arXiv 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.23831">Beyond the Answer: Student-Conditioned Trace Construction for Reasoning Distillation</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Yufei Li, Mingfu Liang, Frank Shyu, Sandeep Pandey, Luke Simon, Xi Liu, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.23831">arXiv:2610.23831</a></div>
+                    </div>
+                </article>
+
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge pre">arXiv 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.20805">When Reasoning Traces Conflict with Evidence: How Answer Configuration Shapes Evidence Following</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.20805">arXiv:2610.20805</a></div>
+                    </div>
+                </article>
+
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge pre">arXiv 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.09107">Constraint Tree Exploration for Learning from Language Feedback</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Daniel R. Jiang, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.09107">arXiv:2610.09107</a></div>
+                    </div>
+                </article>
+
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge pre">arXiv 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.01014">From Discovery to Decision: Finite-Budget Recoverability in LLM Voting</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.01014">arXiv:2610.01014</a></div>
+                    </div>
+                </article>
             </div>
-        </nav>
+        </section>
 
-        <main>
-            <section>
-                <h2>Publications</h2>
-                <p style="font-size:0.9em; color:var(--text-light); margin-bottom:12px;">* Equal contribution. <span style="text-decoration:underline;">Underline</span> indicates me.</p>
+        <section class="section">
+            <div class="section-head"><h2>Accepted Papers</h2></div>
+            <div class="pub-list">
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">NeurIPS 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2604.22565">Learning Evidence Highlighting for Frozen LLMs</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Yufei Li, Mingfu Liang, Xiaohan Wei, Yunchen Pu, Fei Tian, Chonglin Sun, Frank Shyu, Luke Simon, Sandeep Pandey, Xi Liu, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2604.22565">arXiv</a></div>
+                    </div>
+                </article>
 
-                <div class="pub-group-title">Recent Preprints</div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">MobiHoc 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2604.16583">POLAR: Online Learning for LoRA Adapter Caching and Routing in Edge LLM Serving</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2604.16583">arXiv</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Beyond the Answer: Student-Conditioned Trace Construction for Reasoning Distillation</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Yufei Li, Mingfu Liang, Frank Shyu, Sandeep Pandey, Luke Simon, Xi Liu, Jian Li</div>
-                    <div class="pub-venue">arXiv:2610.23831, 2026. <a href="https://arxiv.org/abs/2610.23831">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">ICLR 2026</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/91d193b65d0b120d29503590827de1ea-Abstract-Conference.html">Near-Optimal Online Deployment and Routing for Streaming LLMs</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/91d193b65d0b120d29503590827de1ea-Abstract-Conference.html">Paper</a><a class="pill" href="https://arxiv.org/abs/2506.17254">arXiv</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">When Reasoning Traces Conflict with Evidence: How Answer Configuration Shapes Evidence Following</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Jian Li</div>
-                    <div class="pub-venue">arXiv:2610.20805, 2026. <a href="https://arxiv.org/abs/2610.20805">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">NeurIPS 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html">Constrained Feedback Learning for Non-Stationary Multi-Armed Bandits</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html">Paper</a><a class="pill" href="https://arxiv.org/abs/2509.15073">arXiv</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Constraint Tree Exploration for Learning from Language Feedback</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Daniel R. Jiang, Jian Li</div>
-                    <div class="pub-venue">arXiv:2610.09107, 2026. <a href="https://arxiv.org/abs/2610.09107">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">ICML 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://proceedings.mlr.press/v267/zhang25cv.html">Don't Restart, Just Reuse: Reoptimizing MILPs with Dynamic Parameters</a></h3>
+                        <p class="pub-authors">Sijia Zhang, Shuli Zeng, <span class="me">Shaoang Li</span>, Feng Wu, Shaojie Tang, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://proceedings.mlr.press/v267/zhang25cv.html">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">From Discovery to Decision: Finite-Budget Recoverability in LLM Voting</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</div>
-                    <div class="pub-venue">arXiv:2610.01014, 2026. <a href="https://arxiv.org/abs/2610.01014">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">IJCAI 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://www.ijcai.org/proceedings/2025/296">Guiding Large Language Models in Modeling Optimization Problems via Question Partitioning</a></h3>
+                        <p class="pub-authors">Xiaotian Pan, Junhao Fang, Feng Wu, Sijia Zhang, Yi-Xiang Hu, <span class="me">Shaoang Li</span>, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://www.ijcai.org/proceedings/2025/296">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub-group-title">Accepted Papers</div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">ICLR 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/82f625a28d822d2748b9f5c4f9a89bb9-Abstract-Conference.html">Learning to Select Nodes in Branch and Bound with Sufficient Tree Representation</a></h3>
+                        <p class="pub-authors">Sijia Zhang, Shuli Zeng, <span class="me">Shaoang Li</span>, Feng Wu, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/82f625a28d822d2748b9f5c4f9a89bb9-Abstract-Conference.html">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Learning Evidence Highlighting for Frozen LLMs</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Yufei Li, Mingfu Liang, Xiaohan Wei, Yunchen Pu, Fei Tian, Chonglin Sun, Frank Shyu, Luke Simon, Sandeep Pandey, Xi Liu, Jian Li</div>
-                    <div class="pub-venue">NeurIPS 2026. <a href="https://arxiv.org/abs/2604.22565">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">ACM TOSN 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://doi.org/10.1145/3745783">DPShaping: Balancing Privacy Guarantee and Communication Cost in IoT Traffic Shaping</a></h3>
+                        <p class="pub-authors">Sijia Zhang, Xiang Cui, Haohua Du, <span class="me">Shaoang Li</span>, Yingqi Yu, Jiahui Hou, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://doi.org/10.1145/3745783">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">POLAR: Online Learning for LoRA Adapter Caching and Routing in Edge LLM Serving</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</div>
-                    <div class="pub-venue">MobiHoc 2026. <a href="https://arxiv.org/abs/2604.16583">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">AAAI 2025</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://doi.org/10.1609/aaai.v39i11.33222">FFCG: Effective and Fast Family Column Generation for Solving Large-Scale Linear Program</a></h3>
+                        <p class="pub-authors">Yi-Xiang Hu, Feng Wu, <span class="me">Shaoang Li</span>, Yifang Zhao, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://doi.org/10.1609/aaai.v39i11.33222">Paper</a><a class="pill" href="https://arxiv.org/abs/2412.19066">arXiv</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Near-Optimal Online Deployment and Routing for Streaming LLMs</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</div>
-                    <div class="pub-venue">ICLR 2026. <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/91d193b65d0b120d29503590827de1ea-Abstract-Conference.html">[Paper]</a> <a href="https://arxiv.org/abs/2506.17254">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">IJCAI 2024</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://www.ijcai.org/proceedings/2024/597">Bandits with Concave Aggregated Reward</a></h3>
+                        <p class="pub-authors">Yingqi Yu, Sijia Zhang, <span class="me">Shaoang Li</span>, Lan Zhang, Wei Xie, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://www.ijcai.org/proceedings/2024/597">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Constrained Feedback Learning for Non-Stationary Multi-Armed Bandits</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</div>
-                    <div class="pub-venue">NeurIPS 2025. <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html">[Paper]</a> <a href="https://arxiv.org/abs/2509.15073">[arXiv]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">ICML 2023</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://proceedings.mlr.press/v202/li23aw.html">Optimal Arms Identification with Knapsacks</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Yingqi Yu, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://proceedings.mlr.press/v202/li23aw.html">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Don't Restart, Just Reuse: Reoptimizing MILPs with Dynamic Parameters</div>
-                    <div class="pub-authors">Sijia Zhang, Shuli Zeng, <span class="me">Shaoang Li</span>, Feng Wu, Shaojie Tang, Xiang-Yang Li</div>
-                    <div class="pub-venue">ICML 2025. <a href="https://proceedings.mlr.press/v267/zhang25cv.html">[Paper]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">INFOCOM 2023</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://doi.org/10.1109/INFOCOM53939.2023.10229061">TVFL: Tunable Vertical Federated Learning towards Communication-Efficient Model Serving</a></h3>
+                        <p class="pub-authors">Junhao Wang, Lan Zhang, Yihang Cheng, <span class="me">Shaoang Li</span>, Hong Zhang, Dongbo Huang, Lan Xu</p>
+                        <div class="pills"><a class="pill" href="https://doi.org/10.1109/INFOCOM53939.2023.10229061">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Guiding Large Language Models in Modeling Optimization Problems via Question Partitioning</div>
-                    <div class="pub-authors">Xiaotian Pan, Junhao Fang, Feng Wu, Sijia Zhang, Yi-Xiang Hu, <span class="me">Shaoang Li</span>, Xiang-Yang Li</div>
-                    <div class="pub-venue">IJCAI 2025. <a href="https://www.ijcai.org/proceedings/2025/296">[Paper]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">MASS 2023</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://doi.org/10.1109/MASS58611.2023.00045">Reinforcement Learning for Node Selection in Mixed Integer Programming</a></h3>
+                        <p class="pub-authors">Sijia Zhang, <span class="me">Shaoang Li</span>, Feng Wu, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://doi.org/10.1109/MASS58611.2023.00045">Paper</a></div>
+                    </div>
+                </article>
 
-                <div class="pub">
-                    <div class="pub-title">Learning to Select Nodes in Branch and Bound with Sufficient Tree Representation</div>
-                    <div class="pub-authors">Sijia Zhang, Shuli Zeng, <span class="me">Shaoang Li</span>, Feng Wu, Xiang-Yang Li</div>
-                    <div class="pub-venue">ICLR 2025. <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/82f625a28d822d2748b9f5c4f9a89bb9-Abstract-Conference.html">[Paper]</a></div>
-                </div>
+                <article class="pub">
+                    <div class="pub-badge"><span class="badge">INFOCOM 2022</span></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://doi.org/10.1109/INFOCOM48880.2022.9796973">Online Pricing with Limited Supply and Time-Sensitive Valuations</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Xiang-Yang Li</p>
+                        <div class="pills"><a class="pill" href="https://doi.org/10.1109/INFOCOM48880.2022.9796973">Paper</a></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 
-                <div class="pub">
-                    <div class="pub-title">DPShaping: Balancing Privacy Guarantee and Communication Cost in IoT Traffic Shaping</div>
-                    <div class="pub-authors">Sijia Zhang, Xiang Cui, Haohua Du, <span class="me">Shaoang Li</span>, Yingqi Yu, Jiahui Hou, Xiang-Yang Li</div>
-                    <div class="pub-venue">ACM TOSN 2025. <a href="https://doi.org/10.1145/3745783">[Paper]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">FFCG: Effective and Fast Family Column Generation for Solving Large-Scale Linear Program</div>
-                    <div class="pub-authors">Yi-Xiang Hu, Feng Wu, <span class="me">Shaoang Li</span>, Yifang Zhao, Xiang-Yang Li</div>
-                    <div class="pub-venue">AAAI 2025. <a href="https://doi.org/10.1609/aaai.v39i11.33222">[Paper]</a> <a href="https://arxiv.org/abs/2412.19066">[arXiv]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">Bandits with Concave Aggregated Reward</div>
-                    <div class="pub-authors">Yingqi Yu, Sijia Zhang, <span class="me">Shaoang Li</span>, Lan Zhang, Wei Xie, Xiang-Yang Li</div>
-                    <div class="pub-venue">IJCAI 2024. <a href="https://www.ijcai.org/proceedings/2024/597">[Paper]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">Optimal Arms Identification with Knapsacks</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Yingqi Yu, Xiang-Yang Li</div>
-                    <div class="pub-venue">ICML 2023. <a href="https://proceedings.mlr.press/v202/li23aw.html">[Paper]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">TVFL: Tunable Vertical Federated Learning towards Communication-Efficient Model Serving</div>
-                    <div class="pub-authors">Junhao Wang, Lan Zhang, Yihang Cheng, <span class="me">Shaoang Li</span>, Hong Zhang, Dongbo Huang, Lan Xu</div>
-                    <div class="pub-venue">INFOCOM 2023. <a href="https://doi.org/10.1109/INFOCOM53939.2023.10229061">[Paper]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">Reinforcement Learning for Node Selection in Mixed Integer Programming</div>
-                    <div class="pub-authors">Sijia Zhang, <span class="me">Shaoang Li</span>, Feng Wu, Xiang-Yang Li</div>
-                    <div class="pub-venue">MASS 2023. <a href="https://doi.org/10.1109/MASS58611.2023.00045">[Paper]</a></div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title">Online Pricing with Limited Supply and Time-Sensitive Valuations</div>
-                    <div class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Xiang-Yang Li</div>
-                    <div class="pub-venue">INFOCOM 2022. <a href="https://doi.org/10.1109/INFOCOM48880.2022.9796973">[Paper]</a></div>
-                </div>
-            </section>
-        </main>
-    </div>
+    <footer class="footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Shaoang Li &middot; Stony Brook University</span>
+            <div class="footer-links">
+                <a href="mailto:shaoang.li@stonybrook.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://scholar.google.com/citations?user=TJZXwj0AAAAJ" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+                <a href="https://orcid.org/0000-0002-4025-5580" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+                <a href="https://github.com/ShaoangLi" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="Shaoang_Li_CV.pdf" aria-label="CV"><i class="ai ai-cv"></i></a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
