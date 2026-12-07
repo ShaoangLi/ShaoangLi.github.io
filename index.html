@@ -139,9 +139,11 @@
             <div class="section-head"><h2>Research</h2></div>
             <div class="themes">
                 <article class="theme">
-                    <div class="theme-num">01</div>
-                    <h3>Online Learning &amp; Bandits</h3>
-                    <p>Algorithms with near-optimal regret for sequential decision-making under limited feedback, budget constraints, and non-stationary environments.</p>
+                    <div class="theme-intro">
+                        <div class="theme-num">01</div>
+                        <h3>Online Learning &amp; Bandits</h3>
+                        <p>Algorithms with near-optimal regret for sequential decision-making under limited feedback, budget constraints, and non-stationary environments.</p>
+                    </div>
                     <ul class="theme-papers">
                         <li><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html"><span class="badge">NeurIPS 2025</span><span>Non-stationary bandits with constrained feedback</span></a></li>
                         <li><a href="https://proceedings.mlr.press/v202/li23aw.html"><span class="badge">ICML 2023</span><span>Optimal arms identification with knapsacks</span></a></li>
@@ -150,23 +152,27 @@
                     </ul>
                 </article>
                 <article class="theme">
-                    <div class="theme-num">02</div>
-                    <h3>Adaptive LLM Inference &amp; Serving</h3>
-                    <p>Online learning for running LLM services: which models to deploy, how to route each query, and which adapters to keep in memory, with provable regret guarantees.</p>
-                    <ul class="theme-papers">
-                        <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/91d193b65d0b120d29503590827de1ea-Abstract-Conference.html"><span class="badge">ICLR 2026</span><span>StageRoute: deploying and routing streaming LLMs</span></a></li>
-                        <li><a href="https://arxiv.org/abs/2604.16583"><span class="badge">MobiHoc 2026</span><span>POLAR: LoRA adapter caching and routing</span></a></li>
-                    </ul>
-                </article>
-                <article class="theme">
-                    <div class="theme-num">03</div>
-                    <h3>Reliable LLM Reasoning</h3>
-                    <p>How LLMs find and follow evidence: learned evidence highlighting for frozen models, reasoning traces that conflict with evidence or teach a student, and when voting over sampled answers recovers the right one.</p>
+                    <div class="theme-intro">
+                        <div class="theme-num">02</div>
+                        <h3>Reliable LLM Reasoning</h3>
+                        <p>How LLMs find and follow evidence: learned evidence highlighting for frozen models, reasoning traces that conflict with evidence or teach a student, and when voting over sampled answers recovers the right one.</p>
+                    </div>
                     <ul class="theme-papers">
                         <li><a href="https://arxiv.org/abs/2604.22565"><span class="badge">NeurIPS 2026</span><span>HiLight: evidence highlighting for frozen LLMs</span></a></li>
                         <li><a href="https://arxiv.org/abs/2610.20805"><span class="badge pre">arXiv 2026</span><span>When reasoning traces conflict with evidence</span></a></li>
                         <li><a href="https://arxiv.org/abs/2610.01014"><span class="badge pre">arXiv 2026</span><span>Finite-budget recoverability in LLM voting</span></a></li>
                         <li><a href="https://arxiv.org/abs/2610.23831"><span class="badge pre">arXiv 2026</span><span>Student-conditioned trace distillation</span></a></li>
+                    </ul>
+                </article>
+                <article class="theme">
+                    <div class="theme-intro">
+                        <div class="theme-num">03</div>
+                        <h3>Adaptive LLM Inference &amp; Serving</h3>
+                        <p>Online learning for running LLM services: which models to deploy, how to route each query, and which adapters to keep in memory, with provable regret guarantees.</p>
+                    </div>
+                    <ul class="theme-papers">
+                        <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/91d193b65d0b120d29503590827de1ea-Abstract-Conference.html"><span class="badge">ICLR 2026</span><span>StageRoute: deploying and routing streaming LLMs</span></a></li>
+                        <li><a href="https://arxiv.org/abs/2604.16583"><span class="badge">MobiHoc 2026</span><span>POLAR: LoRA adapter caching and routing</span></a></li>
                     </ul>
                 </article>
             </div>
@@ -213,21 +219,21 @@
                     </div>
                 </article>
                 <article class="sel-pub">
-                    <a class="sel-thumb" href="https://proceedings.mlr.press/v202/li23aw.html"><img src="images/papers/knapsack.png" alt="Experimental results for optimal arms identification with knapsacks" loading="lazy"></a>
+                    <a class="sel-thumb" href="https://arxiv.org/abs/2610.01014"><img src="images/papers/llm-voting.png" alt="Three 16-call voting trajectories showing late recovery, a feasible but never selected answer, and a selected then lost answer" loading="lazy"></a>
                     <div class="sel-body">
-                        <span class="badge">ICML 2023</span>
-                        <h3 class="pub-title"><a href="https://proceedings.mlr.press/v202/li23aw.html">Optimal Arms Identification with Knapsacks</a></h3>
-                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Yingqi Yu, Xiang-Yang Li</p>
-                        <div class="pills"><a class="pill" href="https://proceedings.mlr.press/v202/li23aw.html">Paper</a></div>
+                        <span class="badge pre">arXiv 2026</span>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.01014">From Discovery to Decision: Finite-Budget Recoverability in LLM Voting</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.01014">arXiv</a></div>
                     </div>
                 </article>
                 <article class="sel-pub">
-                    <a class="sel-thumb" href="https://doi.org/10.1109/INFOCOM48880.2022.9796973"><img src="images/papers/pricing.png" alt="Cumulative revenue comparison for online pricing" loading="lazy"></a>
+                    <a class="sel-thumb" href="https://arxiv.org/abs/2610.20805"><img src="images/papers/evidence-following.png" alt="A crossed conflict between a reasoning trace and edited evidence on a HotpotQA question" loading="lazy"></a>
                     <div class="sel-body">
-                        <span class="badge">INFOCOM 2022</span>
-                        <h3 class="pub-title"><a href="https://doi.org/10.1109/INFOCOM48880.2022.9796973">Online Pricing with Limited Supply and Time-Sensitive Valuations</a></h3>
-                        <p class="pub-authors"><span class="me">Shaoang Li</span>, Lan Zhang, Xiang-Yang Li</p>
-                        <div class="pills"><a class="pill" href="https://doi.org/10.1109/INFOCOM48880.2022.9796973">Paper</a></div>
+                        <span class="badge pre">arXiv 2026</span>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.20805">When Reasoning Traces Conflict with Evidence: How Answer Configuration Shapes Evidence Following</a></h3>
+                        <p class="pub-authors"><span class="me">Shaoang Li</span>*, Yanhang Shi*, Jian Li</p>
+                        <div class="pills"><a class="pill" href="https://arxiv.org/abs/2610.20805">arXiv</a></div>
                     </div>
                 </article>
             </div>

@@ -261,14 +261,19 @@ main {
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
+/* Each card spans two shared rows (intro, papers), so the dashed divider
+   lines up across cards. */
 .theme {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     padding: 22px 22px 20px;
     box-shadow: var(--shadow);
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
     transition: transform 0.2s, box-shadow 0.2s;
 }
 .theme:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
@@ -288,11 +293,11 @@ main {
 .theme p {
     font-size: 0.93rem;
     color: var(--text-2);
-    flex: 1;
 }
 .theme-papers {
     list-style: none;
     display: grid;
+    align-content: start;
     gap: 8px;
     margin-top: 18px;
     padding-top: 16px;
