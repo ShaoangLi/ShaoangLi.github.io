@@ -172,17 +172,30 @@ main {
     white-space: nowrap;
 }
 
-/* ---------- Hero (home) ---------- */
+/* ---------- Hero (home) ----------
+   Uses the same three-column grid as the research cards below: profile and
+   bio span two columns, the news card takes the third, so both edges line up. */
 .hero {
     display: grid;
-    grid-template-columns: 210px 1fr;
-    gap: 48px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
     align-items: start;
-    padding-top: 64px;
+    padding-top: 56px;
 }
+.hero-main {
+    grid-column: span 2;
+    padding-right: 28px;
+}
+.hero-head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.hero-id { min-width: 0; }
 .hero-photo {
-    width: 210px;
-    height: 210px;
+    width: 176px;
+    height: 176px;
+    flex-shrink: 0;
     object-fit: cover;
     border-radius: 24px;
     box-shadow: var(--shadow);
@@ -191,7 +204,7 @@ main {
 }
 .hero h1 {
     font-family: var(--font-serif);
-    font-size: 3.1rem;
+    font-size: 3rem;
     font-weight: 500;
     letter-spacing: -0.025em;
     line-height: 1.05;
@@ -210,7 +223,7 @@ main {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 18px;
+    margin-top: 16px;
 }
 .links a {
     display: inline-flex;
@@ -234,9 +247,8 @@ main {
     box-shadow: var(--shadow);
 }
 .bio {
-    margin-top: 26px;
+    margin-top: 30px;
     color: var(--text-2);
-    max-width: 78ch;
 }
 .bio a { font-weight: 500; }
 .interests {
@@ -244,6 +256,35 @@ main {
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 20px;
+}
+.hero-news {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 22px 22px 18px;
+    scroll-margin-top: 80px;
+}
+.hero-news h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    padding-bottom: 12px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--line);
+}
+.hero-news h2::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
 }
 .interests span {
     font-size: 0.82rem;
@@ -442,20 +483,22 @@ a.badge.pre:hover { background: color-mix(in srgb, var(--text-3) 18%, var(--neut
 .pub:hover { background: var(--surface); }
 .pub-badge { padding-top: 2px; }
 
-/* ---------- News ---------- */
+/* ---------- News (card in the hero) ---------- */
 .news { list-style: none; }
 .news li {
     display: grid;
-    grid-template-columns: 92px 1fr;
-    gap: 16px;
+    grid-template-columns: 60px 1fr;
+    gap: 10px;
     padding: 9px 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 0.97rem;
+    border-bottom: 1px dashed var(--line);
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
+.news li:last-child { border-bottom: 0; }
 .news time {
     font-variant-numeric: tabular-nums;
     font-weight: 600;
-    font-size: 0.88rem;
+    font-size: 0.82rem;
     color: var(--text-3);
     padding-top: 1px;
 }
@@ -623,6 +666,8 @@ a.badge.pre:hover { background: color-mix(in srgb, var(--text-3) 18%, var(--neut
 }
 @media (max-width: 980px) {
     .themes, .service-grid { grid-template-columns: 1fr; }
+    .hero { grid-template-columns: 1fr; gap: 32px; }
+    .hero-main { grid-column: auto; padding-right: 0; }
     .cols { grid-template-columns: 1fr; gap: 0; }
 }
 @media (max-width: 720px) {
@@ -643,13 +688,13 @@ a.badge.pre:hover { background: color-mix(in srgb, var(--text-3) 18%, var(--neut
     .nav a.nav-cv { margin-left: 4px; padding: 3px 11px; }
     .section-head { flex-wrap: wrap; row-gap: 2px; }
     .section-head .more { flex-basis: 100%; }
-    .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 36px; }
-    .hero-photo { width: 140px; height: 140px; border-radius: 20px; }
+    .hero { padding-top: 36px; }
+    .hero-head { flex-direction: column; align-items: flex-start; gap: 22px; }
+    .hero-photo { width: 132px; height: 132px; border-radius: 20px; }
     .hero h1 { font-size: 2.4rem; }
     .section { padding-top: 48px; }
     .section-head h2 { font-size: 1.55rem; }
     .page-head h1 { font-size: 2.1rem; }
     .selected { grid-template-columns: 1fr; }
     .pub { grid-template-columns: 1fr; gap: 8px; }
-    .news li { grid-template-columns: 1fr; gap: 0; }
 }
